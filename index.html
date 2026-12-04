@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <title>Список для чтения</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Список для чтения</h1>
+        <form id="form">
+            <input id="input" type="text" placeholder="Название книги" autocomplete="off">
+            <button type="submit">Добавить</button>
+        </form>
+        <div class="filters" id="filters">
+            <button data-filter="all">Все</button>
+            <button data-filter="todo">К прочтению</button>
+            <button data-filter="done">Прочитано</button>
+        </div>
+        <p id="warning"></p>
+        <ul id="list"></ul>
+        <p id="empty" class="empty" hidden>Пока нет книг</p>
+        
+        <script src="app.js" defer></script>
+    </body>
+</html>

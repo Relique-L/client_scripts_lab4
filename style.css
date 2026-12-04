@@ -1,0 +1,176 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    line-height: 1.5;
+    max-width: 620px;
+    margin: 2.5rem auto;
+    padding: 0 1.25rem;
+}
+
+#form {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+#input {
+    flex: 1;
+    min-width: 0;
+    padding: 0.6rem 0.85rem;
+    font-size: 0.95rem;
+    font-family: inherit;
+    border: 1px solid lightgrey;
+    border-radius: 8px;
+}
+
+#input:focus {
+    outline: none;
+    border: 2px solid blue;
+}
+
+button {
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+#form button {
+    padding: 0.6rem 1.1rem;
+    color: white;
+    background-color: blue;
+    border: 1px solid blue;
+}
+
+#form button:hover {
+    background-color: darkblue;
+    border-color: darkblue;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+}
+
+.filters button {
+    padding: 0.35rem 0.75rem;
+    font-size: 0.85rem;
+    background-color: white;
+    border: 1px solid lightgrey;
+}
+
+.filters button:hover {
+    background-color: lightgrey;
+}
+
+.filters button.active {
+    color: blue;
+    border: 2px solid blue;
+}
+
+ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    border: 1px solid lightgrey;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+ul:empty {
+    display: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.7rem 0.9rem;
+    border-bottom: 1px solid lightgrey;
+}
+
+li:last-child {
+    border-bottom: none;
+}
+
+li:hover {
+    background-color: lightgrey;
+}
+
+li input {
+    width: 1.05rem;
+    height: 1.05rem;
+    margin: 0;
+    accent-color: blue;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+li .title {
+    flex: 1;
+    min-width: 0;
+    word-break: break-word;
+}
+
+li.done .title {
+    text-decoration: line-through;
+    color: grey;
+}
+
+li button {
+    padding: 0.25rem 0.55rem;
+    font-size: 0.8rem;
+    flex-shrink: 0;
+}
+
+li .toggle-btn {
+    color: blue;
+    background-color: white;
+    border: 1px solid lightgrey;
+}
+
+li .toggle-btn:hover {
+    background-color: #eef3ff;
+    border-color: blue;
+}
+
+li .delete-btn {
+    color: grey;
+    background-color: transparent;
+    border: 1px solid transparent;
+}
+
+li .delete-btn:hover {
+    color: darkred;
+    background-color: lightcoral;
+    border-color: darkred;
+}
+
+.empty {
+    margin: 1.5rem 0;
+    padding: 1.25rem;
+    text-align: center;
+    color: grey;
+    font-style: italic;
+    border: 1px dashed lightgrey;
+    border-radius: 8px;
+}
+
+#warning {
+    margin: 0 0 0.75rem;
+    font-size: 0.875rem;
+    color: red;
+}
+
+#warning:empty {
+    display: none;
+    margin: 0;
+}
